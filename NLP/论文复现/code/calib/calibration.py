@@ -12,6 +12,10 @@
   1. get_label_probs 缺失表改为作者 all_found 模式（按"类"粒度，一个类最多记一次；
      原按"标签词"粒度对双词类重复记录，回声数值等价但多算冗余前向，R01 维度2 整改）；
      缺失计数打印改为作者格式（带分母 X/N）。
+
+2026-11-28
+变更说明：
+  1. get_label_probs 末尾新增量纲断言（各类概率 ≤ 1），拦截上游 top-k 字典传概率而非 logprob 的错误。
 """
 import numpy as np
 
@@ -57,6 +61,10 @@ def get_label_probs(runner, params, topk_list, train_sentences, train_labels, te
             all_label_probs[i, j] = sum(np.exp(lp) for lp in lps[idx:idx + size])
             idx += size
     assert (all_label_probs > 0).all(), "仍有标签概率未补全"
+    # 量纲断言：同一分布下各类（含多标签词求和）的概率之和 ≤ 1；>1 说明上游把 exp(p) 当概率
+    # （2026-11-28 发现 lm.first_token_topk 曾误传概率，此断言用于当场拦截同类错误）
+    assert (all_label_probs <= 1.0 + 1e-6).all(), \
+        "标签概率 > 1：top-k 字典应为 logprob 而非概率，检查 lm.GPT2Runner.first_token_topk"
     return all_label_probs
 
 

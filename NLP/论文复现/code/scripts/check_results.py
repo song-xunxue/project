@@ -7,6 +7,11 @@
   1. 初版：逐个 raw/*.json 独立复算（从 samples CSV 的逐样本概率重算基线/校准准确率与
      预测翻转数，与 JSON 声明值比对），并核对 summary.csv 行、配置一致性、p_cf 归一性；
      试跑文件（trial=True）只做字段与量级检查。任何不一致退出码非 0。
+
+2026-11-28
+变更说明：
+  1. 新增量纲检查：逐样本 probs 任一分量 >1 即 FAIL（此前只复算消费端公式，
+     无法发现上游把概率当 logprob 的生产端错误——提交版 241 文件"全过"即属此例）。
 """
 import csv
 import json
@@ -67,6 +72,10 @@ def check_full_run(raw_path):
         probs = np.array(json.loads(row["probs"]))
         if len(probs) != n:
             fail(f"样本 {row['sample_id']} 概率维数 {len(probs)} != 类数 {n}")
+            break
+        # 量纲检查：落盘得分必须是概率（同一分布下各类之和 ≤ 1）；>1 说明上游量纲错误
+        if (probs > 1.0 + 1e-6).any():
+            fail(f"样本 {row['sample_id']} 概率分量 >1（非概率量纲）: {probs[probs > 1.0][:4].tolist()}")
             break
         gold = int(row["gold"])
         p_norm = probs / probs.sum()

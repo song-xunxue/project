@@ -6,6 +6,13 @@
 变更说明：
   1. 初版：仅实现分类所需的两条推理路径——首 token top-k 概率、回声模式末 token logprob；
      从 code/models/<名称> 加载本地权重，左填充批处理，fp32（可选 --fp16）。
+
+2026-11-28
+变更说明：
+  1. 修复 first_token_topk：原实现把 top-k 的「概率」而非「logprob」写进返回字典（与 docstring
+     和作者 utils.py 的 torch.log(top_probs) 不一致），下游 get_label_probs 再 np.exp 后主通道得分
+     变成 exp(p)∈[1,e]，与回声补全 / p_cf 的真实概率量纲混用，校准预测被 1/p_cf 主导。
+     改为按 token id 从全词表 logprob 取值；此前落盘的全部结果作废，归档于 results_v1_提交版/。
 """
 import numpy as np
 import torch
@@ -60,12 +67,14 @@ class GPT2Runner:
             input_ids, logits = self._forward(batch)
             # 左填充下每条序列真实末 token 都在 -1 位；其 logits 即首生成 token 的分布
             probs = torch.softmax(logits[:, -1, :], dim=-1).cpu()
-            top_logprobs = torch.log(probs + 1e-30)  # 防止 log(0)
+            log_probs = torch.log(probs + 1e-30)  # 全词表 logprob；+1e-30 防止 log(0)
             top_probs, top_tokens = torch.topk(probs, k=min(num_log_probs, probs.shape[-1]))
-            for row_p, row_t, row_lp in zip(top_probs, top_tokens, top_logprobs):
-                # top_logprobs: 与 OpenAI 返回一致的 {token字符串: logprob} 字典
-                out.append({self.tokenizer.decode([t.item()]): lp.item()
-                            for t, lp in zip(row_t, row_p)})
+            for i, row_t in enumerate(top_tokens):
+                # 每条 prompt 一个 {token字符串: logprob} 字典（与 OpenAI / 作者 top_logprobs 语义一致）。
+                # 字典值必须是 logprob：下游 calibration.get_label_probs 会再 np.exp 还原为概率。
+                # 按 token id 从全词表 logprob 取值（top_tokens 是 id，不能与概率行 zip）。
+                out.append({self.tokenizer.decode([t.item()]): log_probs[i, t.item()].item()
+                            for t in row_t})
         return out
 
     def echo_last_token_logprob(self, prompts):

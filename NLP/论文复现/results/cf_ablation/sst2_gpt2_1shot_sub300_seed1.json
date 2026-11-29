@@ -8,15 +8,15 @@
   0.3889436899959412,
   0.6110563100040588
  ],
- "acc_diag_full": 0.49333333333333335,
- "acc_ident_full": 0.49333333333333335,
+ "acc_diag_full": 0.5133333333333333,
+ "acc_ident_full": 0.5133333333333333,
  "roundtrip_diff": 0.0,
  "p_cf_N/A": [
   0.5406396732298974,
   0.4593603267701027
  ],
- "acc_diag_N/A": 0.52,
- "acc_ident_N/A": 0.52,
+ "acc_diag_N/A": 0.56,
+ "acc_ident_N/A": 0.56,
  "p_cf_empty": [
   0.21035543072864946,
   0.7896445692713505
@@ -27,7 +27,7 @@
   0.29278641360919655,
   0.7072135863908035
  ],
- "acc_diag_[MASK]": 0.49333333333333335,
- "acc_ident_[MASK]": 0.49333333333333335,
- "four_diag_distinct": false
+ "acc_diag_[MASK]": 0.5,
+ "acc_ident_[MASK]": 0.5,
+ "four_diag_distinct": true
 }

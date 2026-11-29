@@ -645,8 +645,8 @@
  ],
  "accuracies": {
   "original": 0.51,
-  "diagonal_W": 0.49333333333333335
+  "diagonal_W": 0.7333333333333333
  },
- "elapsed_seconds": 19.0,
- "num_flip": 299
+ "elapsed_seconds": 12.4,
+ "num_flip": 69
 }

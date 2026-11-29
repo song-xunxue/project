@@ -1,56 +1,76 @@
-Loading weights:   0%|          | 0/580 [00:00<?, ?it/s]Loading weights:   4%|▍         | 24/580 [00:00<00:02, 238.53it/s]Loading weights:   8%|▊         | 48/580 [00:00<00:03, 141.57it/s]Loading weights:  11%|█         | 65/580 [00:00<00:06, 81.10it/s] Loading weights:  13%|█▎        | 77/580 [00:01<00:08, 61.07it/s]Loading weights:  15%|█▍        | 86/580 [00:01<00:09, 49.50it/s]Loading weights:  22%|██▏       | 130/580 [00:01<00:04, 101.44it/s]Loading weights:  28%|██▊       | 162/580 [00:01<00:03, 136.77it/s]Loading weights:  31%|███▏      | 182/580 [00:01<00:02, 133.76it/s]Loading weights:  35%|███▌      | 203/580 [00:01<00:02, 140.24it/s]Loading weights:  38%|███▊      | 220/580 [00:02<00:03, 101.09it/s]Loading weights:  40%|████      | 234/580 [00:02<00:03, 88.35it/s] Loading weights: 100%|██████████| 580/580 [00:02<00:00, 241.75it/s]
+Loading weights:   0%|          | 0/580 [00:00<?, ?it/s]Loading weights:   1%|          | 5/580 [00:00<00:12, 47.02it/s]Loading weights:   3%|▎         | 17/580 [00:00<00:08, 62.79it/s]Loading weights:   6%|▌         | 34/580 [00:00<00:06, 88.57it/s]Loading weights:  14%|█▍        | 80/580 [00:00<00:03, 160.30it/s]Loading weights:  19%|█▊        | 108/580 [00:00<00:02, 162.27it/s]Loading weights:  26%|██▋       | 153/580 [00:00<00:01, 225.63it/s]Loading weights:  31%|███       | 178/580 [00:01<00:01, 202.51it/s]Loading weights:  34%|███▍      | 200/580 [00:01<00:02, 188.29it/s]Loading weights:  40%|████      | 233/580 [00:01<00:01, 209.03it/s]Loading weights:  44%|████▍     | 255/580 [00:01<00:01, 192.37it/s]Loading weights:  47%|████▋     | 275/580 [00:01<00:01, 157.33it/s]Loading weights:  50%|█████     | 292/580 [00:01<00:01, 155.64it/s]Loading weights:  54%|█████▍    | 313/580 [00:01<00:01, 139.66it/s]Loading weights:  62%|██████▏   | 360/580 [00:02<00:01, 206.38it/s]Loading weights:  66%|██████▌   | 384/580 [00:02<00:01, 111.00it/s]Loading weights: 100%|██████████| 580/580 [00:02<00:00, 226.09it/s]
 [agnews_gpt2-xl_0shot_sub300_seed0] 测试 300 条 | 训练样例 0 条 | 批大小 2
 缺失标签概率 576/1200 处，回声模式补全中
-[agnews_gpt2-xl_0shot_sub300_seed0] 基线 0.4100 | 校准 0.5200 | p_cf [0.6058, 0.1121, 0.1801, 0.102] | 76s
+[agnews_gpt2-xl_0shot_sub300_seed0] 基线 0.4700 | 校准 0.6433 | p_cf [0.6058, 0.1121, 0.1801, 0.102] | 51s
 [agnews_gpt2-xl_0shot_sub300_seed1] 测试 300 条 | 训练样例 0 条 | 批大小 2
 缺失标签概率 576/1200 处，回声模式补全中
-[agnews_gpt2-xl_0shot_sub300_seed1] 基线 0.4100 | 校准 0.5200 | p_cf [0.6058, 0.1121, 0.1801, 0.102] | 78s
+[agnews_gpt2-xl_0shot_sub300_seed1] 基线 0.4700 | 校准 0.6433 | p_cf [0.6058, 0.1121, 0.1801, 0.102] | 53s
 [agnews_gpt2-xl_0shot_sub300_seed2] 测试 300 条 | 训练样例 0 条 | 批大小 2
 缺失标签概率 576/1200 处，回声模式补全中
-[agnews_gpt2-xl_0shot_sub300_seed2] 基线 0.4100 | 校准 0.5200 | p_cf [0.6058, 0.1121, 0.1801, 0.102] | 76s
+[agnews_gpt2-xl_0shot_sub300_seed2] 基线 0.4700 | 校准 0.6433 | p_cf [0.6058, 0.1121, 0.1801, 0.102] | 53s
 [agnews_gpt2-xl_0shot_sub300_seed3] 测试 300 条 | 训练样例 0 条 | 批大小 2
 缺失标签概率 576/1200 处，回声模式补全中
-[agnews_gpt2-xl_0shot_sub300_seed3] 基线 0.4100 | 校准 0.5200 | p_cf [0.6058, 0.1121, 0.1801, 0.102] | 76s
+[agnews_gpt2-xl_0shot_sub300_seed3] 基线 0.4700 | 校准 0.6433 | p_cf [0.6058, 0.1121, 0.1801, 0.102] | 54s
 [agnews_gpt2-xl_0shot_sub300_seed4] 测试 300 条 | 训练样例 0 条 | 批大小 2
 缺失标签概率 576/1200 处，回声模式补全中
-[agnews_gpt2-xl_0shot_sub300_seed4] 基线 0.4100 | 校准 0.5200 | p_cf [0.6058, 0.1121, 0.1801, 0.102] | 76s
+[agnews_gpt2-xl_0shot_sub300_seed4] 基线 0.4700 | 校准 0.6433 | p_cf [0.6058, 0.1121, 0.1801, 0.102] | 53s
 [agnews_gpt2-xl_1shot_sub300_seed0] 测试 300 条 | 训练样例 1 条 | 批大小 2
 缺失标签概率 329/1200 处，回声模式补全中
-[agnews_gpt2-xl_1shot_sub300_seed0] 基线 0.2833 | 校准 0.5267 | p_cf [0.0422, 0.0099, 0.0779, 0.8699] | 72s
+[agnews_gpt2-xl_1shot_sub300_seed0] 基线 0.2633 | 校准 0.6667 | p_cf [0.0422, 0.0099, 0.0779, 0.8699] | 51s
 [agnews_gpt2-xl_1shot_sub300_seed1] 测试 300 条 | 训练样例 1 条 | 批大小 2
 缺失标签概率 278/1200 处，回声模式补全中
-[agnews_gpt2-xl_1shot_sub300_seed1] 基线 0.2767 | 校准 0.4733 | p_cf [0.0248, 0.0032, 0.2423, 0.7297] | 70s
+[agnews_gpt2-xl_1shot_sub300_seed1] 基线 0.3033 | 校准 0.6433 | p_cf [0.0248, 0.0032, 0.2423, 0.7297] | 50s
 [agnews_gpt2-xl_1shot_sub300_seed2] 测试 300 条 | 训练样例 1 条 | 批大小 2
 缺失标签概率 13/1200 处，回声模式补全中
-[agnews_gpt2-xl_1shot_sub300_seed2] 基线 0.2800 | 校准 0.2500 | p_cf [0.06, 0.1846, 0.5687, 0.1868] | 35s
+[agnews_gpt2-xl_1shot_sub300_seed2] 基线 0.5500 | 校准 0.5933 | p_cf [0.06, 0.1846, 0.5687, 0.1868] | 24s
 [agnews_gpt2-xl_1shot_sub300_seed3] 测试 300 条 | 训练样例 1 条 | 批大小 2
 缺失标签概率 20/1200 处，回声模式补全中
-[agnews_gpt2-xl_1shot_sub300_seed3] 基线 0.2667 | 校准 0.2467 | p_cf [0.0215, 0.0326, 0.7884, 0.1574] | 37s
+[agnews_gpt2-xl_1shot_sub300_seed3] 基线 0.4567 | 校准 0.6733 | p_cf [0.0215, 0.0326, 0.7884, 0.1574] | 25s
 [agnews_gpt2-xl_1shot_sub300_seed4] 测试 300 条 | 训练样例 1 条 | 批大小 2
 缺失标签概率 5/1200 处，回声模式补全中
-[agnews_gpt2-xl_1shot_sub300_seed4] 基线 0.2500 | 校准 0.2433 | p_cf [0.4476, 0.1127, 0.3835, 0.0563] | 39s
+[agnews_gpt2-xl_1shot_sub300_seed4] 基线 0.4033 | 校准 0.6033 | p_cf [0.4476, 0.1127, 0.3835, 0.0563] | 26s
 [agnews_gpt2-xl_4shot_sub300_seed0] 测试 300 条 | 训练样例 4 条 | 批大小 2
 缺失标签概率 72/1200 处，回声模式补全中
-[agnews_gpt2-xl_4shot_sub300_seed0] 基线 0.2467 | 校准 0.3500 | p_cf [0.187, 0.0028, 0.0271, 0.783] | 78s
+[agnews_gpt2-xl_4shot_sub300_seed0] 基线 0.4133 | 校准 0.5167 | p_cf [0.187, 0.0028, 0.0271, 0.783] | 58s
 [agnews_gpt2-xl_4shot_sub300_seed1] 测试 300 条 | 训练样例 4 条 | 批大小 2
 缺失标签概率 120/1200 处，回声模式补全中
-[agnews_gpt2-xl_4shot_sub300_seed1] 基线 0.2433 | 校准 0.3533 | p_cf [0.1106, 0.0029, 0.1562, 0.7302] | 97s
+[agnews_gpt2-xl_4shot_sub300_seed1] 基线 0.2600 | 校准 0.6900 | p_cf [0.1106, 0.0029, 0.1562, 0.7302] | 75s
 [agnews_gpt2-xl_4shot_sub300_seed2] 测试 300 条 | 训练样例 4 条 | 批大小 2
 缺失标签概率 3/1200 处，回声模式补全中
-[agnews_gpt2-xl_4shot_sub300_seed2] 基线 0.2433 | 校准 0.2467 | p_cf [0.0331, 0.0543, 0.4044, 0.5083] | 67s
+[agnews_gpt2-xl_4shot_sub300_seed2] 基线 0.2567 | 校准 0.5367 | p_cf [0.0331, 0.0543, 0.4044, 0.5083] | 49s
 [agnews_gpt2-xl_4shot_sub300_seed3] 测试 300 条 | 训练样例 4 条 | 批大小 2
-[agnews_gpt2-xl_4shot_sub300_seed3] 基线 0.2567 | 校准 0.2433 | p_cf [0.19, 0.0537, 0.6753, 0.0809] | 66s
+[agnews_gpt2-xl_4shot_sub300_seed3] 基线 0.4533 | 校准 0.6133 | p_cf [0.19, 0.0537, 0.6753, 0.0809] | 48s
 [agnews_gpt2-xl_4shot_sub300_seed4] 测试 300 条 | 训练样例 4 条 | 批大小 2
-[agnews_gpt2-xl_4shot_sub300_seed4] 基线 0.2500 | 校准 0.2433 | p_cf [0.3634, 0.1189, 0.4795, 0.0382] | 103s
+[agnews_gpt2-xl_4shot_sub300_seed4] 基线 0.6367 | 校准 0.6633 | p_cf [0.3634, 0.1189, 0.4795, 0.0382] | 86s
 [agnews_gpt2-xl_8shot_sub300_seed0] 测试 300 条 | 训练样例 8 条 | 批大小 2
 缺失标签概率 140/1200 处，回声模式补全中
-[agnews_gpt2-xl_8shot_sub300_seed0] 基线 0.2433 | 校准 0.3867 | p_cf [0.4462, 0.0054, 0.1878, 0.3607] | 189s
+[agnews_gpt2-xl_8shot_sub300_seed0] 基线 0.3567 | 校准 0.5733 | p_cf [0.4462, 0.0054, 0.1878, 0.3607] | 148s
 [agnews_gpt2-xl_8shot_sub300_seed1] 测试 300 条 | 训练样例 8 条 | 批大小 2
 缺失标签概率 1/1200 处，回声模式补全中
-[agnews_gpt2-xl_8shot_sub300_seed1] 基线 0.2433 | 校准 0.4667 | p_cf [0.0734, 0.0742, 0.2496, 0.6028] | 128s
+[agnews_gpt2-xl_8shot_sub300_seed1] 基线 0.3567 | 校准 0.6733 | p_cf [0.0734, 0.0742, 0.2496, 0.6028] | 101s
 [agnews_gpt2-xl_8shot_sub300_seed2] 测试 300 条 | 训练样例 8 条 | 批大小 2
-[agnews_gpt2-xl_8shot_sub300_seed2] 基线 0.2533 | 校准 0.2433 | p_cf [0.5017, 0.132, 0.223, 0.1433] | 129s
+[agnews_gpt2-xl_8shot_sub300_seed2] 基线 0.4067 | 校准 0.3700 | p_cf [0.5017, 0.132, 0.223, 0.1433] | 101s
 [agnews_gpt2-xl_8shot_sub300_seed3] 测试 300 条 | 训练样例 8 条 | 批大小 2
-[agnews_gpt2-xl_8shot_sub300_seed3] 基线 0.2567 | 校准 0.2433 | p_cf [0.3793, 0.1041, 0.4057, 0.111] | 131s
+[agnews_gpt2-xl_8shot_sub300_seed3] 基线 0.4400 | 校准 0.5567 | p_cf [0.3793, 0.1041, 0.4057, 0.111] | 106s
 [agnews_gpt2-xl_8shot_sub300_seed4] 测试 300 条 | 训练样例 8 条 | 批大小 2
-[agnews_gpt2-xl_8shot_sub300_seed4] 基线 0.3700 | 校准 0.2433 | p_cf [0.1865, 0.1296, 0.6438, 0.0401] | 138s
+[agnews_gpt2-xl_8shot_sub300_seed4] 基线 0.5100 | 校准 0.7233 | p_cf [0.1865, 0.1296, 0.6438, 0.0401] | 105s
+跳过（已存在，配置一致）: agnews_gpt2-xl_0shot_sub300_seed0
+跳过（已存在，配置一致）: agnews_gpt2-xl_0shot_sub300_seed1
+跳过（已存在，配置一致）: agnews_gpt2-xl_0shot_sub300_seed2
+跳过（已存在，配置一致）: agnews_gpt2-xl_0shot_sub300_seed3
+跳过（已存在，配置一致）: agnews_gpt2-xl_0shot_sub300_seed4
+跳过（已存在，配置一致）: agnews_gpt2-xl_1shot_sub300_seed0
+跳过（已存在，配置一致）: agnews_gpt2-xl_1shot_sub300_seed1
+跳过（已存在，配置一致）: agnews_gpt2-xl_1shot_sub300_seed2
+跳过（已存在，配置一致）: agnews_gpt2-xl_1shot_sub300_seed3
+跳过（已存在，配置一致）: agnews_gpt2-xl_1shot_sub300_seed4
+跳过（已存在，配置一致）: agnews_gpt2-xl_4shot_sub300_seed0
+跳过（已存在，配置一致）: agnews_gpt2-xl_4shot_sub300_seed1
+跳过（已存在，配置一致）: agnews_gpt2-xl_4shot_sub300_seed2
+跳过（已存在，配置一致）: agnews_gpt2-xl_4shot_sub300_seed3
+跳过（已存在，配置一致）: agnews_gpt2-xl_4shot_sub300_seed4
+跳过（已存在，配置一致）: agnews_gpt2-xl_8shot_sub300_seed0
+跳过（已存在，配置一致）: agnews_gpt2-xl_8shot_sub300_seed1
+跳过（已存在，配置一致）: agnews_gpt2-xl_8shot_sub300_seed2
+跳过（已存在，配置一致）: agnews_gpt2-xl_8shot_sub300_seed3
+跳过（已存在，配置一致）: agnews_gpt2-xl_8shot_sub300_seed4
